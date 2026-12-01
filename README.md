@@ -1,5 +1,7 @@
 # gha-lab
 
+[![CI](https://github.com/iagonobre/gha-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/iagonobre/gha-lab/actions/workflows/ci.yml)
+
 Projeto-base do laboratório de GitHub Actions (Aula 2): um pacote Python mínimo
 (`calc`) com seis testes. Você **não precisa instalar Python** — todas as
 ferramentas rodam em um contêiner Docker.
@@ -57,5 +59,3 @@ docker run --rm -v "$(pwd)":/app gha-lab-dev pytest -v
 
 `git commit` e `git push` são feitos **no seu computador**, onde estão as
 credenciais do GitHub.
-
-<!-- teste do filtro paths (Atividade 02) -->
