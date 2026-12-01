@@ -1,4 +1,4 @@
-"""Pacote de exemplo para o laboratório de GitHub Actions."""
+"""Pacote de exemplo para o laboratório de GitHub Actions (calc)."""
 
 from .operacoes import divide, media, soma, subtrai
 
